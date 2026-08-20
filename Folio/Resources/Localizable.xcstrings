@@ -1,0 +1,61 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "%lld notes" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : { "state" : "translated", "value" : "%lld note" }
+              },
+              "other" : {
+                "stringUnit" : { "state" : "translated", "value" : "%lld notes" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld words" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : { "state" : "translated", "value" : "%lld word" }
+              },
+              "other" : {
+                "stringUnit" : { "state" : "translated", "value" : "%lld words" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld characters" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : { "state" : "translated", "value" : "%lld character" }
+              },
+              "other" : {
+                "stringUnit" : { "state" : "translated", "value" : "%lld characters" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Delete %lld notes?" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : { "state" : "translated", "value" : "Delete %lld notes?" }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}
