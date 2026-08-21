@@ -1,16 +1,57 @@
 {
   "sourceLanguage" : "en",
   "strings" : {
+    "%@ copy" : {
+
+    },
+    "%@, edited %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@, edited %2$@"
+          }
+        }
+      }
+    },
+    "%lld characters" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld character"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld characters"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
     "%lld notes" : {
       "localizations" : {
         "en" : {
           "variations" : {
             "plural" : {
               "one" : {
-                "stringUnit" : { "state" : "translated", "value" : "%lld note" }
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld note"
+                }
               },
               "other" : {
-                "stringUnit" : { "state" : "translated", "value" : "%lld notes" }
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld notes"
+                }
               }
             }
           }
@@ -23,38 +64,331 @@
           "variations" : {
             "plural" : {
               "one" : {
-                "stringUnit" : { "state" : "translated", "value" : "%lld word" }
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld word"
+                }
               },
               "other" : {
-                "stringUnit" : { "state" : "translated", "value" : "%lld words" }
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld words"
+                }
               }
             }
           }
         }
       }
     },
-    "%lld characters" : {
-      "localizations" : {
-        "en" : {
-          "variations" : {
-            "plural" : {
-              "one" : {
-                "stringUnit" : { "state" : "translated", "value" : "%lld character" }
-              },
-              "other" : {
-                "stringUnit" : { "state" : "translated", "value" : "%lld characters" }
-              }
-            }
-          }
-        }
-      }
+    "Add" : {
+
+    },
+    "Add Link" : {
+
+    },
+    "Add link (⌘K)" : {
+
+    },
+    "Add Link…" : {
+
+    },
+    "Address" : {
+
+    },
+    "Align Left" : {
+
+    },
+    "Align Right" : {
+
+    },
+    "Alignment" : {
+
+    },
+    "Automatic" : {
+
+    },
+    "Bigger" : {
+
+    },
+    "Blue" : {
+
+    },
+    "Body" : {
+
+    },
+    "Bold" : {
+
+    },
+    "Bulleted List" : {
+
+    },
+    "Cancel" : {
+
+    },
+    "Center" : {
+
+    },
+    "Check spelling while typing" : {
+
+    },
+    "Clear search" : {
+
+    },
+    "Delete" : {
+
     },
     "Delete %lld notes?" : {
       "localizations" : {
         "en" : {
-          "stringUnit" : { "state" : "translated", "value" : "Delete %lld notes?" }
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete %lld notes?"
+          }
         }
       }
+    },
+    "Delete Note" : {
+
+    },
+    "Delete this note?" : {
+
+    },
+    "Duplicate" : {
+
+    },
+    "Each note is a separate file, so two Macs editing different notes never conflict. Changes made elsewhere appear here as soon as iCloud delivers them." : {
+
+    },
+    "Edited %@" : {
+
+    },
+    "example.com" : {
+
+    },
+    "Export" : {
+
+    },
+    "Export As" : {
+
+    },
+    "Export Note" : {
+
+    },
+    "Export this note" : {
+
+    },
+    "Find in All Notes" : {
+
+    },
+    "Folder" : {
+
+    },
+    "Folio" : {
+
+    },
+    "Folio couldn't convert this note to %@." : {
+
+    },
+    "Folio couldn't read the notes folder at %@." : {
+
+    },
+    "Folio couldn't render this note as a PDF." : {
+
+    },
+    "Format" : {
+
+    },
+    "Formatting is applied per note and saved with it." : {
+
+    },
+    "General" : {
+
+    },
+    "Gray" : {
+
+    },
+    "Green" : {
+
+    },
+    "Heading" : {
+
+    },
+    "Highlight" : {
+
+    },
+    "iCloud Drive" : {
+
+    },
+    "iCloud isn't available" : {
+
+    },
+    "Italic" : {
+
+    },
+    "Jump to a note…" : {
+
+    },
+    "Justify" : {
+
+    },
+    "Lists" : {
+
+    },
+    "Location" : {
+
+    },
+    "Monospaced" : {
+
+    },
+    "New Note" : {
+
+    },
+    "New note (⌘N)" : {
+
+    },
+    "No matches" : {
+
+    },
+    "No Matches" : {
+
+    },
+    "No Note Selected" : {
+
+    },
+    "No Notes Yet" : {
+
+    },
+    "Note" : {
+
+    },
+    "Numbered List" : {
+
+    },
+    "OK" : {
+
+    },
+    "On This Mac" : {
+
+    },
+    "Optional" : {
+
+    },
+    "Orange" : {
+
+    },
+    "Paragraph style" : {
+
+    },
+    "PDF" : {
+
+    },
+    "Pin" : {
+
+    },
+    "Pin note" : {
+
+    },
+    "Pin Note" : {
+
+    },
+    "Print…" : {
+
+    },
+    "Purple" : {
+
+    },
+    "Quick Open…" : {
+
+    },
+    "Red" : {
+
+    },
+    "Remove Formatting" : {
+
+    },
+    "Remove formatting from the selection" : {
+
+    },
+    "Remove Highlight" : {
+
+    },
+    "Remove Link" : {
+
+    },
+    "Reveal" : {
+
+    },
+    "Reveal Notes Folder in Finder" : {
+
+    },
+    "Rich Text (.rtf)" : {
+
+    },
+    "Search all notes" : {
+
+    },
+    "Sign in to iCloud in System Settings, and make sure this build is signed with a Developer ID team that has the iCloud Documents capability enabled. Folio keeps notes on this Mac until then." : {
+
+    },
+    "Smaller" : {
+
+    },
+    "Smart quotes and dashes" : {
+
+    },
+    "Something went wrong" : {
+
+    },
+    "Start typing to search" : {
+
+    },
+    "Storage" : {
+
+    },
+    "Strikethrough" : {
+
+    },
+    "Style" : {
+
+    },
+    "Subheading" : {
+
+    },
+    "Text" : {
+
+    },
+    "Text color and highlight" : {
+
+    },
+    "This can't be undone." : {
+
+    },
+    "Title" : {
+
+    },
+    "Underline" : {
+
+    },
+    "Unpin" : {
+
+    },
+    "Unpin note" : {
+
+    },
+    "Unpin Note" : {
+
+    },
+    "Web Page (.html)" : {
+
+    },
+    "Where notes are kept" : {
+
+    },
+    "Word Document (.docx)" : {
+
+    },
+    "Yesterday" : {
+
     }
   },
   "version" : "1.0"
